@@ -46,5 +46,5 @@ Open `index.html` in your browser or serve the folder with any local static serv
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-delta.vercel.app">Portfolio</a></sub>
+  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-rehman.vercel.app">Portfolio</a></sub>
 </div>
